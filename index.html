@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil | Khosirin</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0F172A',       // Biru dongker
+            primarySoft: '#1E293B',
+            accent: '#F59E0B',        // Kuning emas
+            accentSoft: '#FCD34D',
+            secondary: '#7F1D1D',     // Merah dongker
+            secondarySoft: '#991B1B',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-slate-50 text-primary dark:bg-slate-950 dark:text-slate-100">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="fixed w-full top-0 bg-primary text-white shadow z-50">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+
+    <h1 class="text-xl font-bold tracking-wide">Rins</h1>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex items-center space-x-6">
+      <a href="#home" class="hover:text-accent transition">Home</a>
+      <a href="#about" class="hover:text-accent transition">Tentang Saya</a>
+      <a href="#experience" class="hover:text-accent transition">Pengalaman</a>
+      <a href="#certification" class="hover:text-accent transition">Sertifikasi</a>
+      <a href="#gallery" class="hover:text-accent transition">Galeri</a>
+      <a href="#contact" class="hover:text-accent transition">Kontak</a>
+
+      <button id="toggleDark"
+        class="px-3 py-1 rounded bg-primarySoft hover:bg-accent hover:text-primary transition">
+        🌙
+      </button>
+    </div>
+
+    <!-- Mobile Button -->
+    <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+    class="hidden md:hidden bg-primarySoft text-white px-6 pb-4 space-y-3">
+    <a href="#home" class="block hover:text-accent">Home</a>
+    <a href="#about" class="block hover:text-accent">Tentang Saya</a>
+    <a href="#experience" class="block hover:text-accent">Pengalaman</a>
+    <a href="#certification" class="block hover:text-accent">Sertifikasi</a>
+    <a href="#gallery" class="block hover:text-accent">Galeri</a>
+    <a href="#contact" class="block hover:text-accent">Kontak</a>
+
+    <button id="toggleDarkMobile"
+      class="w-full py-2 rounded bg-accent text-primary font-semibold">
+      🌙 Mode Gelap
+    </button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="home"
+  class="pt-36 pb-24 bg-gradient-to-b from-primary to-primarySoft text-white">
+  <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-10">
+
+    <img src="img/me.jpg"
+      alt="Fotoku"
+      class="w-42 h-52 md:w-46 md:h-56 rounded-full object-cover
+             border-4 border-accent shadow-xl">
+
+    <div class="text-center md:text-left">
+      <h2 class="text-4xl font-bold mb-4">
+        Khosirin, S.Kom
+      </h2>
+      <p class="text-xl text-accentSoft mb-6">
+        IT Support • Konsultan Bisnis • Programmer
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+        <a href="#contact"
+          class="px-6 py-3 bg-accent text-primary rounded-lg font-semibold hover:bg-accentSoft transition">
+          Hubungi Saya
+        </a>
+        <a href="#about"
+          class="px-6 py-3 border border-accent text-accent rounded-lg hover:bg-accent hover:text-primary transition">
+          Tentang Saya
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TENTANG ================= -->
+<section id="about" class="py-20 bg-white dark:bg-primarySoft">
+  <div class="max-w-5xl mx-auto px-6">
+    <h3 class="text-3xl font-bold mb-6 text-primary dark:text-accent">
+      Tentang Saya
+    </h3>
+    <p class="leading-relaxed">
+     Saya lulusan Universitas Amikom Purwokerto 2024 dengan pengalaman lebih
+dari 2 tahun di bidang pemrograman website, networking,
+Digital Marketing dan Business Consultant. Berlatar belakang sebagai IT Intern di beberapa perusahaan seperti BAZNAS
+saya telah membantu institusi dalam mengoptimalkan pengambilan keputusan IT,
+mengembangkan sistem berbasis teknologi, serta menyusun strategi
+pemasaran digital yang efektif dan terukur. Saya juga pernah bekerja sebagai Business Consultant di PT. Equity World Futures Surabaya kemudian saya membuka usaha jasa sendiri seperti konter dan cctv di Kalimantan Tengah.
+
+Keahlian saya meliputi networking pemrograman, serta kampanye digital marketing. Saya berkomitmen untuk terus belajar dan
+berbagi pengetahuan guna menciptakan dampak positif melalui teknologi.
+    </p>
+  </div>
+</section>
+
+<!-- ================= PENGALAMAN ================= -->
+<section id="experience" class="py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <h3 class="text-3xl font-bold mb-6 text-primary dark:text-accent">
+      Pengalaman
+    </h3>
+    <div class="space-y-4">
+      <div class="p-4 bg-white dark:bg-primarySoft rounded shadow border-l-4 border-secondary">
+        <strong>Back End Developer Web Prodi Informatika Universitas Amikom Purwokerto</strong> 2022-2023
+      </div>
+      <div class="p-4 bg-white dark:bg-primarySoft rounded shadow border-l-4 border-secondary">
+        <strong>Internship Champ Resto (Raa Chaa)</strong> 2023
+      </div>
+      <div class="p-4 bg-white dark:bg-primarySoft rounded shadow border-l-4 border-secondary">
+        <strong>IT Staff Internship BAZNAS Banyumas</strong> 2023-2024
+      </div>
+      <div class="p-4 bg-white dark:bg-primarySoft rounded shadow border-l-4 border-secondary">
+        <strong>Marketing KSP Bhina Rahardja</strong> 2024
+      </div>
+      <div class="p-4 bg-white dark:bg-primarySoft rounded shadow border-l-4 border-secondary">
+        <strong>Business Consultant PT Equity World Futures Surabaya</strong> 2024-2025
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERTIFIKASI ================= -->
+<section id="certification" class="py-20 bg-white dark:bg-primarySoft">
+  <div class="max-w-5xl mx-auto px-6">
+    <h3 class="text-3xl font-bold mb-6 text-primary dark:text-accent">
+      Sertifikasi
+    </h3>
+    <ul class="list-disc ml-6 space-y-2">
+      <li>System Operasi Red Hat by Redhat Academy 2023</li>
+      <li>Microsoft Office by Trust Point 2023</li>
+      <li>IELTS 2023</li>
+      <li>KMMI IoT By INDOBOT X Universitas Negeri Yogyakarta 2022</li>
+      <li>Delegasi International Model United Nations - Daring 2021</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= GALERI ================= -->
+<section id="gallery" class="py-20 bg-slate-50 dark:bg-primary">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <h3 class="text-3xl font-bold mb-10 text-primary dark:text-accent">
+      Galeri
+    </h3>
+    <p>Klik Pada Gambar Untuk Memperbesar Gambar</p>
+    <br>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+
+      <!-- Item -->
+      <div class="rounded-lg overflow-hidden shadow-lg bg-white dark:bg-primarySoft">
+       <img src="img/sswprodi.png"
+     alt="Website prodi IF"
+     class="gallery-img w-full h-48 object-cover cursor-pointer">
+        <div class="p-3 text-center">
+          <h4 class="font-semibold text-primary dark:text-accent">
+            Tampilan Website Prodi Informatika Universitas AMIKOM Purwokerto
+          </h4>
+        </div>
+      </div>
+
+      <div class="rounded-lg overflow-hidden shadow-lg bg-white dark:bg-primarySoft">
+        <img src="img/ssbaznas.png"
+     alt="Web Simba Baznas"
+     class="gallery-img w-full h-48 object-cover cursor-pointer">
+        <div class="p-3 text-center">
+          <h4 class="font-semibold text-primary dark:text-accent">
+            Web SIMBA BAZNAS
+          </h4>
+        </div>
+      </div>
+
+      <div class="rounded-lg overflow-hidden shadow-lg bg-white dark:bg-primarySoft">
+    <img src="img/ssluaran.png"
+     alt="Web Luaran LPPM"
+     class="gallery-img w-full h-48 object-cover cursor-pointer">
+        <div class="p-3 text-center">
+          <h4 class="font-semibold text-primary dark:text-accent">
+            Tampilan Web Luaran LPPM Universitas AMIKOM Purwokerto
+          </h4>
+        </div>
+      </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= KONTAK ================= -->
+<section id="contact" class="py-20 bg-white dark:bg-primarySoft">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <h3 class="text-3xl font-bold mb-10 text-primary dark:text-accent">
+      Kontak
+    </h3>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- WhatsApp -->
+      <div class="p-6 bg-slate-50 dark:bg-primary rounded-lg shadow 
+                  border-t-4 border-accent text-center">
+        <div class="text-4xl mb-4">📱</div>
+        <h4 class="font-semibold text-lg mb-2">WhatsApp</h4>
+        <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+          Hubungi saya via WhatsApp
+        </p>
+        <a href="https://wa.me/6285894509523"
+           target="_blank"
+           class="inline-block px-4 py-2 bg-accent text-primary 
+                  rounded hover:bg-accentSoft font-semibold transition">
+          +62 85894509523
+        </a>
+      </div>
+
+      <!-- Email -->
+      <div class="p-6 bg-slate-50 dark:bg-primary rounded-lg shadow 
+                  border-t-4 border-secondary text-center">
+        <div class="text-4xl mb-4">✉️</div>
+        <h4 class="font-semibold text-lg mb-2">Email</h4>
+        <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+          Kirim pesan via email
+        </p>
+        <a href="mailto:arifin.nursalim354@gmail.com"
+           class="inline-block px-4 py-2 bg-secondary text-white 
+                  rounded hover:bg-secondarySoft transition">
+          khosirin313.sukses@gmail.com
+        </a>
+      </div>
+
+      <!-- Alamat -->
+      <div class="p-6 bg-slate-50 dark:bg-primary rounded-lg shadow 
+                  border-t-4 border-primary text-center">
+        <div class="text-4xl mb-4">📍</div>
+        <h4 class="font-semibold text-lg mb-2">Alamat</h4>
+        <p class="text-sm text-gray-600 dark:text-gray-300">
+          Indonesia <br>
+          Gumelar - Jawa Tengah
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="py-6 text-center bg-primary text-accent">
+  © 2026 Rinstech
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const html = document.documentElement;
+
+  document.getElementById("toggleDark").onclick = () =>
+    html.classList.toggle("dark");
+
+  document.getElementById("toggleDarkMobile").onclick = () =>
+    html.classList.toggle("dark");
+
+  menuBtn.onclick = () =>
+    mobileMenu.classList.toggle("hidden");
+</script>
+<!-- ================= BACK TO TOP ================= -->
+<button id="backToTop"
+  class="hidden fixed bottom-6 right-6 z-50
+         w-12 h-12 rounded-full
+         bg-secondary text-white text-2xl
+         shadow-lg hover:bg-secondarySoft
+         transition duration-300">
+  ↑
+</button>
+<script>
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+      backToTop.classList.remove("hidden");
+    } else {
+      backToTop.classList.add("hidden");
+    }
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+<!-- ================= LIGHTBOX MODAL ================= -->
+<div id="lightbox"
+     class="fixed inset-0 z-50 hidden
+            bg-black/80 backdrop-blur-sm
+            flex items-center justify-center px-4">
+
+  <div class="relative max-w-5xl w-full">
+    
+    <!-- Close Button -->
+    <button id="closeLightbox"
+      class="absolute -top-10 right-0
+             text-white text-3xl
+             hover:text-accent transition">
+      ✕
+    </button>
+
+    <!-- Image -->
+    <img id="lightboxImg"
+         src=""
+         alt=""
+         class="w-full max-h-[85vh] object-contain rounded-lg shadow-2xl">
+
+    <!-- Caption -->
+    <p id="lightboxCaption"
+       class="mt-4 text-center text-white text-lg font-semibold">
+    </p>
+  </div>
+</div>
+
+<script>
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  const closeLightbox = document.getElementById("closeLightbox");
+
+  document.querySelectorAll(".gallery-img").forEach(img => {
+    img.addEventListener("click", () => {
+      lightboxImg.src = img.src;
+      lightboxCaption.textContent = img.alt;
+      lightbox.classList.remove("hidden");
+    });
+  });
+
+  closeLightbox.addEventListener("click", () => {
+    lightbox.classList.add("hidden");
+  });
+
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) {
+      lightbox.classList.add("hidden");
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      lightbox.classList.add("hidden");
+    }
+  });
+</script>
+
+</body>
+</html>
